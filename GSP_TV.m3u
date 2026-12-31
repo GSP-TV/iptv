@@ -1,6 +1,6 @@
 #EXTM3U
-# GSP TV | Versão 3 — 31/12/2026 | UTF-8
-# Formato SmartOne IPTV: tvg-type=live/movie/serie. Novos endereços e versões MOV conferidos via HTTP em 31/12/2026.
+# GSP TV | Versão 4 — 31/12/2026 | UTF-8
+# Formato SmartOne IPTV: tvg-type=live/movie/serie. Novas fontes da versão 4: manifestos HLS e disponibilidade dos vídeos via HTTP conferidos em 31/12/2026; não testados na TV.
 # Lista pessoal de acesso a fontes públicas e obras abertas; não retransmite conteúdo. Reprodução e disponibilidade dependem da fonte e aparelho.
 # Filmes e episódios da Wikimedia: versões MOV (MPEG-4, 360p) oferecidas pela própria Wikimedia; original indicado no comentário.
 #EXTINF:-1 tvg-type="live" group-title="Abertos - Brasil" tvg-name="TV Brasil",TV Brasil
@@ -120,3 +120,66 @@ https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Caminandes_-_Gran
 # https://commons.wikimedia.org/wiki/File:Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm
 #EXTINF:-1 tvg-type="serie" tvg-serie="1" tvg-season="1" tvg-episode="3" serie-title="Caminandes" group-title="Séries - Animação de licença aberta",Caminandes S01E03 - Llamigos
 https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm.360p.mpeg4.mov
+
+# ===== VERSÃO 4 | CANAIS INTERNACIONAIS =====
+# Fonte: https://www3.nhk.or.jp/nhkworld/en/live/
+#EXTINF:-1 tvg-type="live" group-title="Internacionais - Notícias e variedades" tvg-name="NHK World-Japan (Inglês)",NHK World-Japan (Inglês)
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+# Fonte: https://www.rtve.es/play/tve-internacional/
+#EXTINF:-1 tvg-type="live" group-title="Internacionais - Notícias e variedades" tvg-name="TVE Internacional América (Espanhol)",TVE Internacional América (Espanhol)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
+# Fonte: https://www.rtve.es/play/
+#EXTINF:-1 tvg-type="live" group-title="Internacionais - Notícias e variedades" tvg-name="RTVE 24 Horas (Espanhol)",RTVE 24 Horas (Espanhol)
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+# Fonte: https://www.aljazeera.net/live
+#EXTINF:-1 tvg-type="live" group-title="Internacionais - Notícias e variedades" tvg-name="Al Jazeera (Árabe)",Al Jazeera (Árabe)
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+
+# ===== VERSÃO 4 | FILMES E CURTAS =====
+# Blender Foundation, CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+# Fonte: https://commons.wikimedia.org/wiki/File:Glass_Half_-_Blender_Open_Movie-full_movie.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Animação de licença aberta",Glass Half (2015)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/0/02/Glass_Half_-_Blender_Open_Movie-full_movie.webm/Glass_Half_-_Blender_Open_Movie-full_movie.webm.360p.mpeg4.mov
+# Blender Foundation, CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+# Fonte: https://commons.wikimedia.org/wiki/File:The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Animação de licença aberta",The Daily Dweebs (2017)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b2/The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm/The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm.360p.mpeg4.mov
+# Buster Keaton e Clyde Bruckman; domínio público indicado pela Wikimedia Commons.
+# Fonte: https://commons.wikimedia.org/wiki/File:The_General_1926_720p.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Clássicos de domínio público",A General (1926) - The General
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/The_General_1926_720p.webm/The_General_1926_720p.webm.360p.mpeg4.mov
+# Buster Keaton; domínio público indicado pela Wikimedia Commons.
+# Fonte: https://commons.wikimedia.org/wiki/File:Sherlock_Jr.%281924%29.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Clássicos de domínio público",Sherlock Jr. (1924)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fb/Sherlock_Jr.%281924%29.webm/Sherlock_Jr.%281924%29.webm.360p.mpeg4.mov
+# Harry O. Hoyt; domínio público indicado pela Wikimedia Commons.
+# Fonte: https://commons.wikimedia.org/wiki/File:The_Lost_World_%281925%29%2C_full.ogv
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Clássicos de domínio público",O Mundo Perdido (1925)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e2/The_Lost_World_%281925%29%2C_full.ogv/The_Lost_World_%281925%29%2C_full.ogv.360p.mpeg4.mov
+# Rex Ingram; domínio público indicado pela Wikimedia Commons.
+# Fonte: https://commons.wikimedia.org/wiki/File:The_Magician_%281926%29.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Clássicos de domínio público",O Mágico (1926) - The Magician
+https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8f/The_Magician_%281926%29.webm/The_Magician_%281926%29.webm.360p.mpeg4.mov
+# Harry Langdon; domínio público indicado pela Wikimedia Commons.
+# Fonte: https://commons.wikimedia.org/wiki/File:Fatal_Footsteps_%281926%29.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Clássicos de domínio público",Fatal Footsteps (1926)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/9/90/Fatal_Footsteps_%281926%29.webm/Fatal_Footsteps_%281926%29.webm.360p.mpeg4.mov
+# Roscoe Arbuckle e Grover Jones; domínio público indicado pela Wikimedia Commons.
+# Fonte: https://commons.wikimedia.org/wiki/File:The_Iron_Mule_%281925%29.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Clássicos de domínio público",The Iron Mule (1925)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2c/The_Iron_Mule_%281925%29.webm/The_Iron_Mule_%281925%29.webm.360p.mpeg4.mov
+
+# ===== VERSÃO 4 | COLEÇÃO EDUCACIONAL: EXPLORANDO O ESPAÇO =====
+# Curadoria GSP TV de visualizações independentes da NASA; não é uma série televisiva oficial. Créditos: NASA/Goddard Space Flight Center Scientific Visualization Studio.
+# Fonte/créditos: https://svs.gsfc.nasa.gov/3874/
+#EXTINF:-1 tvg-type="serie" tvg-serie="1" tvg-season="1" tvg-episode="1" serie-title="Explorando o Espaço" group-title="Séries - Coleções educativas",Explorando o Espaço S01E01 - Passeio pela Lua
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a003800/a003874/tour_nodata_720p30.mp4
+# Fonte/créditos: https://svs.gsfc.nasa.gov/3594/
+#EXTINF:-1 tvg-type="serie" tvg-serie="1" tvg-season="1" tvg-episode="2" serie-title="Explorando o Espaço" group-title="Séries - Coleções educativas",Explorando o Espaço S01E02 - Relevo lunar
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a003500/a003594/spflyvis_720p30.mp4
+# Fonte/créditos: https://svs.gsfc.nasa.gov/4868/
+#EXTINF:-1 tvg-type="serie" tvg-serie="1" tvg-season="1" tvg-episode="3" serie-title="Explorando o Espaço" group-title="Séries - Coleções educativas",Explorando o Espaço S01E03 - Cratera Clavius na Lua
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004868/clavius_720p60.mp4
+# Fonte/créditos: https://svs.gsfc.nasa.gov/652/
+#EXTINF:-1 tvg-type="serie" tvg-serie="1" tvg-season="1" tvg-episode="4" serie-title="Explorando o Espaço" group-title="Séries - Coleções educativas",Explorando o Espaço S01E04 - Valles Marineris em Marte
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a000600/a000652/a000652.mp4
