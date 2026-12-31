@@ -1,105 +1,122 @@
 #EXTM3U
-# GSP TV | Versão 2 — 31/12/2026 | UTF-8
-# Endereços públicos, sem credenciais. Novas URLs verificadas por HTTP e tipo de arquivo/manifesto; reprodução depende do aparelho.
-# Disponibilidade, direitos de exibição e compatibilidade dependem de cada emissora e aparelho.
-#EXTINF:-1 group-title="Abertos - Brasil" tvg-name="TV Brasil",TV Brasil
+# GSP TV | Versão 3 — 31/12/2026 | UTF-8
+# Formato SmartOne IPTV: tvg-type=live/movie/serie. Novos endereços e versões MOV conferidos via HTTP em 31/12/2026.
+# Lista pessoal de acesso a fontes públicas e obras abertas; não retransmite conteúdo. Reprodução e disponibilidade dependem da fonte e aparelho.
+# Filmes e episódios da Wikimedia: versões MOV (MPEG-4, 360p) oferecidas pela própria Wikimedia; original indicado no comentário.
+#EXTINF:-1 tvg-type="live" group-title="Abertos - Brasil" tvg-name="TV Brasil",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 group-title="Abertos - Brasil" tvg-name="TV Brasil Internacional",TV Brasil Internacional
+#EXTINF:-1 tvg-type="live" group-title="Abertos - Brasil" tvg-name="TV Brasil Internacional",TV Brasil Internacional
 https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 group-title="Abertos - Brasil" tvg-name="TV Cultura",TV Cultura
+#EXTINF:-1 tvg-type="live" group-title="Abertos - Brasil" tvg-name="TV Cultura",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 # Fonte da emissora: https://redeminas.tv/aovivo/
-#EXTINF:-1 group-title="Abertos - Brasil" tvg-name="Rede Minas",Rede Minas
+#EXTINF:-1 tvg-type="live" group-title="Abertos - Brasil" tvg-name="Rede Minas",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 # Fonte da emissora: https://www.tve.com.br/
-#EXTINF:-1 group-title="Abertos - Brasil" tvg-name="TVE RS",TVE RS
+#EXTINF:-1 tvg-type="live" group-title="Abertos - Brasil" tvg-name="TVE RS",TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 
-#EXTINF:-1 group-title="Cultura e Educação" tvg-name="TV UFOP",TV UFOP
+#EXTINF:-1 tvg-type="live" group-title="Cultura e Educação" tvg-name="TV UFOP",TV UFOP
 https://app.tvufop.com.br/hls/tvufop.m3u8
 # Fonte da emissora: https://canaleducacao.ebc.com.br/ao-vivo
-#EXTINF:-1 group-title="Cultura e Educação" tvg-name="Canal Educação",Canal Educação
+#EXTINF:-1 tvg-type="live" group-title="Cultura e Educação" tvg-name="Canal Educação",Canal Educação
 https://canaleducacao-stream.ebc.com.br/index.m3u8
 
-#EXTINF:-1 group-title="Notícias e Institucionais" tvg-name="Canal Gov",Canal Gov
+#EXTINF:-1 tvg-type="live" group-title="Notícias e Institucionais" tvg-name="Canal Gov",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 group-title="Notícias e Institucionais" tvg-name="TV Câmara",TV Câmara
+#EXTINF:-1 tvg-type="live" group-title="Notícias e Institucionais" tvg-name="TV Câmara",TV Câmara
 https://stream3.camara.leg.br/tv1/manifest.m3u8
 # Fonte da emissora: https://www.almg.gov.br/comunicacao/ao-vivo/
-#EXTINF:-1 group-title="Notícias e Institucionais" tvg-name="TV Assembleia MG",TV Assembleia MG
+#EXTINF:-1 tvg-type="live" group-title="Notícias e Institucionais" tvg-name="TV Assembleia MG",TV Assembleia MG
 https://streaming.almg.gov.br/live/tvalmg2.m3u8
 # Fonte da emissora: https://www.uol.com.br/play/ao-vivo/canal-uol/
-#EXTINF:-1 group-title="Notícias e Institucionais" tvg-name="Canal UOL",Canal UOL
+#EXTINF:-1 tvg-type="live" group-title="Notícias e Institucionais" tvg-name="Canal UOL",Canal UOL
 https://video24.mais.uol.com.br/live/6146.m3u8
 
-#EXTINF:-1 group-title="Notícias Internacionais" tvg-name="DW",DW - Internacional
+# Fonte da emissora: https://www.canalrural.com.br/ao-vivo/
+#EXTINF:-1 tvg-type="live" group-title="Agronegócio" tvg-name="Canal Rural",Canal Rural
+https://isaocorp.cloudecast.com/canalrural/index.m3u8
+
+#EXTINF:-1 tvg-type="live" group-title="Notícias Internacionais" tvg-name="DW",DW - Internacional
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
-#EXTINF:-1 group-title="Notícias Internacionais" tvg-name="France 24 English",France 24 - Inglês
+#EXTINF:-1 tvg-type="live" group-title="Notícias Internacionais" tvg-name="France 24 English",France 24 - Inglês
 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
-#EXTINF:-1 group-title="Notícias Internacionais" tvg-name="France 24 Français",France 24 - Francês
+#EXTINF:-1 tvg-type="live" group-title="Notícias Internacionais" tvg-name="France 24 Français",France 24 - Francês
 https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_900.m3u8
-#EXTINF:-1 group-title="Notícias Internacionais" tvg-name="Bloomberg TV",Bloomberg TV - Inglês
+#EXTINF:-1 tvg-type="live" group-title="Notícias Internacionais" tvg-name="Bloomberg TV",Bloomberg TV - Inglês
 https://www.bloomberg.com/media-manifest/streams/us.m3u8
 # Fonte da emissora: https://www.france24.com/es/en-vivo
-#EXTINF:-1 group-title="Notícias Internacionais" tvg-name="France 24 - Espanhol",France 24 - Espanhol
+#EXTINF:-1 tvg-type="live" group-title="Notícias Internacionais" tvg-name="France 24 - Espanhol",France 24 - Espanhol
 https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
 # Fonte da emissora: https://www.dw.com/es/media-center/tv-en-vivo/s-100817
-#EXTINF:-1 group-title="Notícias Internacionais" tvg-name="DW - Espanhol",DW - Espanhol
+#EXTINF:-1 tvg-type="live" group-title="Notícias Internacionais" tvg-name="DW - Espanhol",DW - Espanhol
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 
 # Filmes abertos (curtas). Obras originais, sem edição.
 # Big Buck Bunny (c) Blender Foundation, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
 # Fonte: https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_alt.webm
-#EXTINF:-1 group-title="Filmes - Curtas de licença aberta",Big Buck Bunny (2008)
-https://upload.wikimedia.org/wikipedia/commons/8/88/Big_Buck_Bunny_alt.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Curtas de licença aberta",Big Buck Bunny (2008)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/8/88/Big_Buck_Bunny_alt.webm/Big_Buck_Bunny_alt.webm.360p.mpeg4.mov
 # Tears of Steel (c) Blender Foundation, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
 # Fonte: https://download.blender.org/demo/movies/ToS/
-#EXTINF:-1 group-title="Filmes - Curtas de licença aberta",Tears of Steel (2012)
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Curtas de licença aberta",Tears of Steel (2012)
 https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
 # Sintel (c) Blender Foundation, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
 # Fonte: https://commons.wikimedia.org/wiki/File:Sintel_movie_-_Blender_Fondation.ogv
-#EXTINF:-1 group-title="Filmes - Curtas de licença aberta",Sintel (2010)
-https://upload.wikimedia.org/wikipedia/commons/7/79/Sintel_movie_-_Blender_Fondation.ogv
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Curtas de licença aberta",Sintel (2010)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/79/Sintel_movie_-_Blender_Fondation.ogv/Sintel_movie_-_Blender_Fondation.ogv.360p.mpeg4.mov
 # Elephants Dream (c) Blender Foundation, CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5/
 # Fonte: https://commons.wikimedia.org/wiki/File:Elephants_Dream(HQ).webm
-#EXTINF:-1 group-title="Filmes - Curtas de licença aberta",Elephants Dream (2006)
-https://upload.wikimedia.org/wikipedia/commons/0/02/Elephants_Dream%28HQ%29.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Curtas de licença aberta",Elephants Dream (2006)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/0/02/Elephants_Dream%28HQ%29.webm/Elephants_Dream%28HQ%29.webm.360p.mpeg4.mov
 
 # Blender Foundation | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/ | Arquivo hospedado na Wikimedia Commons, sem edição nossa.
 # Fonte: https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm
-#EXTINF:-1 group-title="Filmes - Curtas de licença aberta" tvg-name="Spring (2019)",Spring (2019)
-https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Curtas de licença aberta" tvg-name="Spring (2019)",Spring (2019)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a5/Spring_-_Blender_Open_Movie.webm/Spring_-_Blender_Open_Movie.webm.360p.mpeg4.mov
 # Blender Foundation | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/ | Arquivo hospedado na Wikimedia Commons, sem edição nossa.
 # Fonte: https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm
-#EXTINF:-1 group-title="Filmes - Curtas de licença aberta" tvg-name="Coffee Run (2020)",Coffee Run (2020)
-https://upload.wikimedia.org/wikipedia/commons/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Curtas de licença aberta" tvg-name="Coffee Run (2020)",Coffee Run (2020)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm/Coffee_Run_-_Blender_Open_Movie-full_movie.webm.360p.mpeg4.mov
 # Blender Foundation | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/ | Arquivo hospedado na Wikimedia Commons, sem edição nossa.
 # Fonte: https://commons.wikimedia.org/wiki/File:Charge_-_Blender_Open_Movie-full_movie.webm
-#EXTINF:-1 group-title="Filmes - Curtas de licença aberta" tvg-name="Charge (2022)",Charge (2022)
-https://upload.wikimedia.org/wikipedia/commons/7/7a/Charge_-_Blender_Open_Movie-full_movie.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Curtas de licença aberta" tvg-name="Charge (2022)",Charge (2022)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7a/Charge_-_Blender_Open_Movie-full_movie.webm/Charge_-_Blender_Open_Movie-full_movie.webm.360p.mpeg4.mov
 # Edwin S. Porter | Domínio público | https://creativecommons.org/publicdomain/mark/1.0/ | Arquivo hospedado na Wikimedia Commons, sem edição nossa.
 # Fonte: https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_%281903%29.webm
-#EXTINF:-1 group-title="Filmes - Clássicos de domínio público" tvg-name="O Grande Roubo do Trem (1903)",O Grande Roubo do Trem (1903)
-https://upload.wikimedia.org/wikipedia/commons/d/d7/The_Great_Train_Robbery_%281903%29.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Clássicos de domínio público" tvg-name="O Grande Roubo do Trem (1903)",O Grande Roubo do Trem (1903)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d7/The_Great_Train_Robbery_%281903%29.webm/The_Great_Train_Robbery_%281903%29.webm.360p.mpeg4.mov
 # Georges Méliès | Domínio público | https://creativecommons.org/publicdomain/mark/1.0/ | Arquivo hospedado na Wikimedia Commons, sem edição nossa.
 # Fonte: https://commons.wikimedia.org/wiki/File:Le_Voyage_de_Gulliver_%281902%29.webm
-#EXTINF:-1 group-title="Filmes - Clássicos de domínio público" tvg-name="Viagem de Gulliver (1902)",Viagem de Gulliver (1902)
-https://upload.wikimedia.org/wikipedia/commons/2/2d/Le_Voyage_de_Gulliver_%281902%29.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Clássicos de domínio público" tvg-name="Viagem de Gulliver (1902)",Viagem de Gulliver (1902)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2d/Le_Voyage_de_Gulliver_%281902%29.webm/Le_Voyage_de_Gulliver_%281902%29.webm.360p.mpeg4.mov
 # Blender Studio | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/ | Arquivo hospedado na Wikimedia Commons, sem edição nossa.
 # Fonte: https://commons.wikimedia.org/wiki/File:Sprite_Fright_-_Open_Movie_by_Blender_Studio.webm
-#EXTINF:-1 group-title="Filmes - Curtas de licença aberta" tvg-name="Sprite Fright (2021)",Sprite Fright (2021)
-https://upload.wikimedia.org/wikipedia/commons/7/74/Sprite_Fright_-_Open_Movie_by_Blender_Studio.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Curtas de licença aberta" tvg-name="Sprite Fright (2021)",Sprite Fright (2021)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/74/Sprite_Fright_-_Open_Movie_by_Blender_Studio.webm/Sprite_Fright_-_Open_Movie_by_Blender_Studio.webm.360p.mpeg4.mov
+# Blender Foundation | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/
+# Fonte: https://commons.wikimedia.org/wiki/File:HERO_-_Blender_Open_Movie-full_movie.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Curtas de licença aberta" tvg-name="HERO (2018)",HERO (2018)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a9/HERO_-_Blender_Open_Movie-full_movie.webm/HERO_-_Blender_Open_Movie-full_movie.webm.360p.mpeg4.mov
+# Blender Foundation | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/
+# Fonte: https://commons.wikimedia.org/wiki/File:WING_IT!_-_Blender_Open_Movie-full_movie.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Curtas de licença aberta" tvg-name="WING IT! (2023)",WING IT! (2023)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/38/WING_IT%21_-_Blender_Open_Movie-full_movie.webm/WING_IT%21_-_Blender_Open_Movie-full_movie.webm.360p.mpeg4.mov
+# Blender Foundation | CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0/
+# Fonte: https://commons.wikimedia.org/wiki/File:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm
+#EXTINF:-1 tvg-type="movie" group-title="Filmes - Curtas de licença aberta" tvg-name="Cosmos Laundromat - First Cycle (2015)",Cosmos Laundromat - First Cycle (2015)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/36/Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm/Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm.360p.mpeg4.mov
 
 # Série de animação Caminandes — Pablo Vazquez, Beorn Leonard, Francesco Siddi / Blender Institute.
 # Episódio 1 CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
 # Fonte: https://commons.wikimedia.org/wiki/File:Caminandes-_Llama_Drama_-_Short_Movie.ogv
-#EXTINF:-1 group-title="Séries - Animação de licença aberta",Caminandes S01E01 - Llama Drama
-https://upload.wikimedia.org/wikipedia/commons/d/d0/Caminandes-_Llama_Drama_-_Short_Movie.ogv
+#EXTINF:-1 tvg-type="serie" tvg-serie="1" tvg-season="1" tvg-episode="1" serie-title="Caminandes" group-title="Séries - Animação de licença aberta",Caminandes S01E01 - Llama Drama
+https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d0/Caminandes-_Llama_Drama_-_Short_Movie.ogv/Caminandes-_Llama_Drama_-_Short_Movie.ogv.360p.mpeg4.mov
 # Episódio 2 (CC) caminandes.com, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
 # Fonte: https://commons.wikimedia.org/wiki/File:Caminandes_-_Gran_Dillama_-_Blender_Foundation%27s_new_Open_Movie.webm
-#EXTINF:-1 group-title="Séries - Animação de licença aberta",Caminandes S01E02 - Gran Dillama
-https://upload.wikimedia.org/wikipedia/commons/7/7c/Caminandes_-_Gran_Dillama_-_Blender_Foundation%27s_new_Open_Movie.webm
+#EXTINF:-1 tvg-type="serie" tvg-serie="1" tvg-season="1" tvg-episode="2" serie-title="Caminandes" group-title="Séries - Animação de licença aberta",Caminandes S01E02 - Gran Dillama
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Caminandes_-_Gran_Dillama_-_Blender_Foundation%27s_new_Open_Movie.webm/Caminandes_-_Gran_Dillama_-_Blender_Foundation%27s_new_Open_Movie.webm.360p.mpeg4.mov
 # Episódio 3 (c) Blender Institute / Caminandes, licença e créditos na página de origem:
 # https://commons.wikimedia.org/wiki/File:Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm
-#EXTINF:-1 group-title="Séries - Animação de licença aberta",Caminandes S01E03 - Llamigos
-https://upload.wikimedia.org/wikipedia/commons/a/ab/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm
+#EXTINF:-1 tvg-type="serie" tvg-serie="1" tvg-season="1" tvg-episode="3" serie-title="Caminandes" group-title="Séries - Animação de licença aberta",Caminandes S01E03 - Llamigos
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm.360p.mpeg4.mov
